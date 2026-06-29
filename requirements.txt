@@ -1,0 +1,8 @@
+streamlit==1.35.0
+plotly==5.22.0
+pandas==2.2.2
+numpy==1.26.4
+anthropic==0.28.0
+fpdf2==2.7.9
+scipy==1.13.0
+python-dotenv==1.0.1
